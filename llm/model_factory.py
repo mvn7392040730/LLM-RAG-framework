@@ -1,0 +1,2 @@
+class Modelfactory:
+    pass

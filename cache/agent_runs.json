@@ -1,0 +1,43 @@
+[
+  {
+    "question": "What is 25 * 14?",
+    "steps": [
+      {
+        "tool": "calculator",
+        "input": "25 * 14",
+        "output": "350"
+      }
+    ],
+    "final_answer": "350"
+  },
+  {
+    "question": "What is a Kubernetes Pod?",
+    "steps": [
+      {
+        "tool": "rag",
+        "input": "What is a Kubernetes Pod?",
+        "output": "A Pod is the smallest deployable unit in Kubernetes."
+      }
+    ],
+    "final_answer": "A Pod is the smallest deployable unit in Kubernetes."
+  },
+  {
+    "question": "What is the weather in London in Fahrenheit?",
+    "steps": [
+      {
+        "tool": "weather",
+        "input": "London",
+        "output": {
+          "city": "London",
+          "temperature_celsius": 22
+        }
+      },
+      {
+        "tool": "calculator",
+        "input": "(22 * 9/5) + 32",
+        "output": "71.6"
+      }
+    ],
+    "final_answer": "71.6"
+  }
+]

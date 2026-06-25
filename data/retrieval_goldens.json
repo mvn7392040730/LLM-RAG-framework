@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is a Kubernetes Pod?",
+    "reference_answer": "A Pod is the smallest deployable unit in Kubernetes.",
+
+    "relevant_doc_ids": [
+      "k8s_001",
+      "k8s_004",
+      "k8s_005"
+    ]
+  }
+]

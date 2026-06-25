@@ -1,0 +1,22 @@
+[
+  {
+    "id": "k8s_001",
+    "text": "A Pod is the smallest deployable unit in Kubernetes."
+  },
+  {
+    "id": "k8s_002",
+    "text": "A Deployment manages replicas of Pods."
+  },
+  {
+    "id": "k8s_003",
+    "text": "A Service exposes Pods over the network."
+  },
+  {
+    "id": "k8s_004",
+    "text": "A Pod can contain one or more containers."
+  },
+  {
+    "id": "k8s_005",
+    "text": "Pods share networking and storage."
+  }
+]

@@ -1,0 +1,7 @@
+google-genai
+python-dotenv
+pytest
+pandas
+tenacity
+sentence-transformers
+scikit-learn

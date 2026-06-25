@@ -1,0 +1,87 @@
+{
+  "What is a Kubernetes Pod?": {
+    "reference_answer": "A Pod is the smallest deployable unit in Kubernetes.",
+    "relevant_doc_ids": [
+      "k8s_001",
+      "k8s_004",
+      "k8s_005"
+    ],
+    "runs": {
+      "temp_0.0": {
+        "response": "A Pod is the smallest deployable unit in Kubernetes.",
+        "retrieved_doc_ids": [
+          "k8s_001",
+          "k8s_002",
+          "k8s_003"
+        ],
+        "retrieved_contexts": [
+          {
+            "id": "k8s_001",
+            "text": "A Pod is the smallest deployable unit in Kubernetes."
+          },
+          {
+            "id": "k8s_002",
+            "text": "A Deployment manages replicas of Pods."
+          },
+          {
+            "id": "k8s_003",
+            "text": "A Service exposes Pods over the network."
+          }
+        ],
+        "model": "gemini-2.5-flash"
+      },
+      "temp_1.0": {
+        "response": "A Pod is the smallest deployable unit in Kubernetes.",
+        "retrieved_doc_ids": [
+          "k8s_001",
+          "k8s_002",
+          "k8s_003"
+        ],
+        "retrieved_contexts": [
+          {
+            "id": "k8s_001",
+            "text": "A Pod is the smallest deployable unit in Kubernetes."
+          },
+          {
+            "id": "k8s_002",
+            "text": "A Deployment manages replicas of Pods."
+          },
+          {
+            "id": "k8s_003",
+            "text": "A Service exposes Pods over the network."
+          }
+        ],
+        "model": "gemini-2.5-flash"
+      }
+    }
+  },
+  "What is the weather in London in Fahrenheit?": {
+    "reference_answer": "",
+    "relevant_doc_ids": [],
+    "runs": {
+      "temp_0.0": {
+        "response": "The provided context does not contain any information about the weather in London or any other location.",
+        "retrieved_doc_ids": [
+          "k8s_001",
+          "k8s_002",
+          "k8s_003"
+        ],
+        "retrieved_contexts": [
+          {
+            "id": "k8s_001",
+            "text": "A Pod is the smallest deployable unit in Kubernetes."
+          },
+          {
+            "id": "k8s_002",
+            "text": "A Deployment manages replicas of Pods."
+          },
+          {
+            "id": "k8s_003",
+            "text": "A Service exposes Pods over the network."
+          }
+        ],
+        "model": "gemini-2.5-flash"
+      }
+    }
+  }
+}

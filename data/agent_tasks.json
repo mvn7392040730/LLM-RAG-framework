@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What is 25 * 14?",
+    "expected_tools": ["calculator"],
+    "expected_steps": 1,
+    "expected_answer": "350"
+  },
+  {
+    "question": "What is a Kubernetes Pod?",
+    "expected_tools": ["rag"],
+    "expected_steps": 1,
+    "expected_answer": "A Pod is the smallest deployable unit in Kubernetes."
+  },
+  {
+    "question": "What is the weather in London in Fahrenheit?",
+    "expected_tools": ["weather", "calculator"],
+    "expected_steps": 2,
+    "expected_answer": "71.6"
+  }
+]

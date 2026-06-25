@@ -1,0 +1,29 @@
+{
+  "What is 25 * 14?": {
+    "tool_selection": 1.0,
+    "tool_accuracy": 1.0,
+    "workflow_success": 1.0,
+    "steps_efficiency": 1.0,
+    "task_completion": 1.0,
+    "trajectory_similarity": 1.0,
+    "latency": 0
+  },
+  "What is a Kubernetes Pod?": {
+    "tool_selection": 1.0,
+    "tool_accuracy": 1.0,
+    "workflow_success": 1.0,
+    "steps_efficiency": 1.0,
+    "task_completion": 1.0,
+    "trajectory_similarity": 1.0,
+    "latency": 0
+  },
+  "What is the weather in London in Fahrenheit?": {
+    "tool_selection": 1.0,
+    "tool_accuracy": 1.0,
+    "workflow_success": 1.0,
+    "steps_efficiency": 1.0,
+    "task_completion": 1.0,
+    "trajectory_similarity": 1.0,
+    "latency": 0
+  }
+}
